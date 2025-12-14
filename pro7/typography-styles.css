@@ -1,0 +1,279 @@
+/* Typography System Styles */
+
+:root {
+    /* Font Families */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Font Weights */
+    --weight-light: 300;
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+    
+    /* Font Sizes */
+    --size-h1: 2.5rem;
+    --size-h2: 2rem;
+    --size-h3: 1.5rem;
+    --size-body-large: 1.125rem;
+    --size-body-regular: 1rem;
+    --size-body-small: 0.875rem;
+    
+    /* Line Heights */
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.6;
+    
+    /* Colors */
+    --color-primary: #2c3e50;
+    --color-secondary: #7f8c8d;
+    --color-accent: #3498db;
+    --color-background: #ffffff;
+    --color-surface: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--size-body-regular);
+    line-height: var(--line-height-normal);
+    color: var(--color-primary);
+    background-color: var(--color-background);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.main-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: var(--weight-bold);
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: var(--size-body-large);
+    color: var(--color-secondary);
+    font-weight: var(--weight-regular);
+}
+
+/* Typography Hierarchy */
+.h1 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: var(--weight-bold);
+    line-height: var(--line-height-tight);
+    margin-bottom: 1rem;
+}
+
+.h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: var(--weight-semibold);
+    line-height: var(--line-height-tight);
+    margin-bottom: 0.75rem;
+}
+
+.h3 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: var(--weight-medium);
+    line-height: var(--line-height-normal);
+    margin-bottom: 0.5rem;
+}
+
+.body-large {
+    font-size: var(--size-body-large);
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 1rem;
+}
+
+.body-regular {
+    font-size: var(--size-body-regular);
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-normal);
+    margin-bottom: 1rem;
+}
+
+.body-small {
+    font-size: var(--size-body-small);
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-normal);
+    color: var(--color-secondary);
+    margin-bottom: 0.75rem;
+}
+
+/* Section Styles */
+.section-title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: var(--weight-semibold);
+    margin-bottom: 2rem;
+    color: var(--color-primary);
+}
+
+.font-pairing {
+    margin-bottom: 3rem;
+}
+
+.pairing-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.font-demo {
+    padding: 1rem;
+}
+
+.demo-label {
+    font-size: var(--size-body-small);
+    font-weight: var(--weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+}
+
+.heading-demo {
+    margin-bottom: 1rem;
+}
+
+/* Usage Examples */
+.usage-examples {
+    margin-bottom: 3rem;
+}
+
+.example-card {
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--color-accent);
+}
+
+.card-title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: var(--weight-semibold);
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+.card-description {
+    font-size: var(--size-body-regular);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 1.5rem;
+    color: var(--color-secondary);
+}
+
+.cta-button {
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: var(--size-body-regular);
+    font-weight: var(--weight-medium);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #2980b9;
+}
+
+.example-article {
+    margin-bottom: 2rem;
+}
+
+.article-title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: var(--weight-semibold);
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+.article-intro {
+    font-size: var(--size-body-large);
+    font-weight: var(--weight-medium);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+.article-body {
+    font-size: var(--size-body-regular);
+    line-height: var(--line-height-relaxed);
+    color: var(--color-secondary);
+}
+
+/* Alternative Pairings */
+.alternatives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.alt-pairing {
+    background-color: var(--color-surface);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.alt-title {
+    font-family: var(--font-heading);
+    font-size: var(--size-body-large);
+    font-weight: var(--weight-medium);
+    margin-bottom: 0.5rem;
+    color: var(--color-primary);
+}
+
+.alt-fonts {
+    font-size: var(--size-body-small);
+    color: var(--color-secondary);
+    font-weight: var(--weight-regular);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .pairing-showcase {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .alternatives-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .container {
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,281 @@
+/* Typography System Styles */
+:root {
+    /* Font Families */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Font Sizes */
+    --text-h1: 3rem;        /* 48px */
+    --text-h2: 2.25rem;     /* 36px */
+    --text-h3: 1.5rem;      /* 24px */
+    --text-large: 1.125rem; /* 18px */
+    --text-regular: 1rem;   /* 16px */
+    --text-small: 0.875rem; /* 14px */
+    
+    /* Line Heights */
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.6;
+    
+    /* Colors */
+    --color-primary: #1a1a1a;
+    --color-secondary: #666666;
+    --color-accent: #2563eb;
+    --color-background: #ffffff;
+    --color-surface: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--text-regular);
+    line-height: var(--line-height-normal);
+    color: var(--color-primary);
+    background-color: var(--color-background);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    line-height: var(--line-height-tight);
+    margin-bottom: 1rem;
+}
+
+.main-title {
+    font-size: var(--text-h1);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-size: var(--text-h2);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin: 3rem 0 2rem 0;
+}
+
+.subtitle {
+    font-size: var(--text-large);
+    color: var(--color-secondary);
+    margin-bottom: 3rem;
+}
+
+/* Typography Scale */
+.h1 {
+    font-size: var(--text-h1);
+    font-weight: 700;
+}
+
+.h2 {
+    font-size: var(--text-h2);
+    font-weight: 600;
+}
+
+.h3 {
+    font-size: var(--text-h3);
+    font-weight: 500;
+}
+
+/* Body Text */
+.body-large {
+    font-size: var(--text-large);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 1rem;
+}
+
+.body-regular {
+    font-size: var(--text-regular);
+    line-height: var(--line-height-normal);
+    margin-bottom: 1rem;
+}
+
+.body-small {
+    font-size: var(--text-small);
+    line-height: var(--line-height-normal);
+    color: var(--color-secondary);
+}
+
+/* Layout Components */
+.header {
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 2rem;
+}
+
+.font-pairing {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.pairing-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 2rem;
+    background-color: var(--color-surface);
+    border-radius: 8px;
+}
+
+.font-demo {
+    padding: 1.5rem;
+    background-color: var(--color-background);
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+
+.demo-label {
+    font-size: var(--text-small);
+    font-weight: 600;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+.heading-demo {
+    margin-bottom: 1rem;
+}
+
+/* Typography Scale Demo */
+.scale-demo {
+    display: grid;
+    gap: 2rem;
+}
+
+.scale-item {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.scale-label {
+    font-size: var(--text-small);
+    font-weight: 600;
+    color: var(--color-accent);
+    text-transform: uppercase;
+}
+
+.scale-example {
+    margin: 0;
+}
+
+.scale-specs {
+    font-size: var(--text-small);
+    color: var(--color-secondary);
+    font-family: 'Courier New', monospace;
+}
+
+/* Usage Examples */
+.example-card {
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.card-title {
+    font-size: var(--text-h3);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.card-intro {
+    font-size: var(--text-large);
+    font-weight: 500;
+    color: var(--color-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.card-body {
+    font-size: var(--text-regular);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 1.5rem;
+}
+
+.card-caption {
+    font-size: var(--text-small);
+    color: var(--color-secondary);
+    font-style: italic;
+}
+
+/* Implementation Guide */
+.implementation-guide {
+    margin-top: 3rem;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.guide-item {
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.guide-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.guide-title {
+    font-size: var(--text-h3);
+    font-weight: 600;
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+}
+
+.guide-text {
+    font-size: var(--text-regular);
+    color: var(--color-secondary);
+    line-height: var(--line-height-relaxed);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    :root {
+        --text-h1: 2.5rem;
+        --text-h2: 2rem;
+        --text-h3: 1.25rem;
+    }
+    
+    .pairing-showcase {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .scale-item {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .container {
+        padding: 1rem;
+    }
+    
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+}

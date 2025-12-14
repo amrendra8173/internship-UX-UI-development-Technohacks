@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typography System - App Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="typography-styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-decoration"></div>
+            <h1 class="main-title">Typography System</h1>
+            <p class="subtitle">Enhancing readability and user engagement</p>
+            <div class="header-stats">
+                <div class="stat-item">
+                    <i class="fas fa-font"></i>
+                    <span>2 Font Families</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-palette"></i>
+                    <span>Modern Design</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Responsive</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="font-pairing">
+            <div class="section-header">
+                <h2 class="section-title">Primary Font Pairing</h2>
+                <div class="section-badge">Featured</div>
+            </div>
+            <div class="pairing-showcase">
+                <div class="font-demo heading-demo-card">
+                    <div class="demo-header">
+                        <i class="fas fa-heading"></i>
+                        <h3 class="demo-label">Headings: Playfair Display</h3>
+                    </div>
+                    <div class="font-samples">
+                        <h1 class="heading-demo h1">Main Heading (H1)</h1>
+                        <h2 class="heading-demo h2">Section Heading (H2)</h2>
+                        <h3 class="heading-demo h3">Subsection Heading (H3)</h3>
+                    </div>
+                    <div class="font-info">
+                        <span class="font-weight">Weights: 400, 500, 600, 700</span>
+                    </div>
+                </div>
+                <div class="font-demo body-demo-card">
+                    <div class="demo-header">
+                        <i class="fas fa-paragraph"></i>
+                        <h3 class="demo-label">Body Text: Inter</h3>
+                    </div>
+                    <div class="font-samples">
+                        <p class="body-large">Large body text for important content and introductions.</p>
+                        <p class="body-regular">Regular body text for standard content, articles, and descriptions.</p>
+                        <p class="body-small">Small body text for captions, footnotes, and secondary information.</p>
+                    </div>
+                    <div class="font-info">
+                        <span class="font-weight">Weights: 300, 400, 500, 600, 700</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="usage-examples">
+            <h2 class="section-title">Usage Examples</h2>
+            
+            <div class="example-card featured-card">
+                <div class="card-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3 class="card-title">Welcome to Our App</h3>
+                <p class="card-description">Experience seamless design with our carefully crafted typography system that enhances readability and creates visual hierarchy.</p>
+                <div class="card-actions">
+                    <button class="cta-button primary">Get Started</button>
+                    <button class="cta-button secondary">Learn More</button>
+                </div>
+            </div>
+
+            <div class="example-article">
+                <div class="article-meta">
+                    <span class="article-category">Design Guide</span>
+                    <span class="read-time"><i class="fas fa-clock"></i> 2 min read</span>
+                </div>
+                <h2 class="article-title">Design Principles</h2>
+                <p class="article-intro">Typography is the foundation of great user interface design. It guides users through content and creates emotional connections.</p>
+                <p class="article-body">Our typography system uses Playfair Display for headings to create elegance and personality, while Inter ensures optimal readability for body text across all devices and screen sizes.</p>
+                <div class="article-tags">
+                    <span class="tag">Typography</span>
+                    <span class="tag">Design</span>
+                    <span class="tag">UX</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="alternative-pairings">
+            <h2 class="section-title">Alternative Font Pairings</h2>
+            <div class="alternatives-grid">
+                <div class="alt-pairing modern">
+                    <div class="pairing-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h4 class="alt-title">Modern & Clean</h4>
+                    <p class="alt-fonts">Montserrat + Source Sans Pro</p>
+                    <div class="pairing-preview">Aa</div>
+                </div>
+                <div class="alt-pairing professional">
+                    <div class="pairing-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h4 class="alt-title">Professional</h4>
+                    <p class="alt-fonts">Roboto Slab + Open Sans</p>
+                    <div class="pairing-preview">Aa</div>
+                </div>
+                <div class="alt-pairing creative">
+                    <div class="pairing-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h4 class="alt-title">Creative</h4>
+                    <p class="alt-fonts">Poppins + Lato</p>
+                    <div class="pairing-preview">Aa</div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">Typography System v1.0 - Crafted with attention to detail</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Documentation</a>
+                    <a href="#" class="footer-link">GitHub</a>
+                    <a href="#" class="footer-link">License</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

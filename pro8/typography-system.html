@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typography System - App Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="typography-styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">Typography System</h1>
+            <p class="subtitle">Enhancing readability and user engagement</p>
+        </header>
+
+        <section class="font-pairing">
+            <h2 class="section-title">Primary Font Pairing</h2>
+            <div class="pairing-showcase">
+                <div class="font-demo">
+                    <h3 class="demo-label">Headings: Playfair Display</h3>
+                    <h1 class="heading-demo h1">Main Heading (H1)</h1>
+                    <h2 class="heading-demo h2">Section Heading (H2)</h2>
+                    <h3 class="heading-demo h3">Subsection Heading (H3)</h3>
+                </div>
+                <div class="font-demo">
+                    <h3 class="demo-label">Body Text: Inter</h3>
+                    <p class="body-large">Large body text for important content and introductions.</p>
+                    <p class="body-regular">Regular body text for general content, descriptions, and paragraphs.</p>
+                    <p class="body-small">Small body text for captions, labels, and secondary information.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="typography-scale">
+            <h2 class="section-title">Typography Scale</h2>
+            <div class="scale-demo">
+                <div class="scale-item">
+                    <span class="scale-label">H1</span>
+                    <h1 class="scale-example">The quick brown fox</h1>
+                    <span class="scale-specs">48px / 3rem - Playfair Display Bold</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-label">H2</span>
+                    <h2 class="scale-example">The quick brown fox</h2>
+                    <span class="scale-specs">36px / 2.25rem - Playfair Display Semibold</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-label">H3</span>
+                    <h3 class="scale-example">The quick brown fox</h3>
+                    <span class="scale-specs">24px / 1.5rem - Playfair Display Medium</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-label">Body Large</span>
+                    <p class="body-large scale-example">The quick brown fox jumps over the lazy dog</p>
+                    <span class="scale-specs">18px / 1.125rem - Inter Regular</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-label">Body Regular</span>
+                    <p class="body-regular scale-example">The quick brown fox jumps over the lazy dog</p>
+                    <span class="scale-specs">16px / 1rem - Inter Regular</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-label">Body Small</span>
+                    <p class="body-small scale-example">The quick brown fox jumps over the lazy dog</p>
+                    <span class="scale-specs">14px / 0.875rem - Inter Regular</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="usage-examples">
+            <h2 class="section-title">Usage Examples</h2>
+            <div class="example-card">
+                <h3 class="card-title">Welcome to Our App</h3>
+                <p class="card-intro">Discover amazing features designed to enhance your daily productivity and streamline your workflow.</p>
+                <p class="card-body">Our intuitive interface combines powerful functionality with elegant design, making it easy for users of all skill levels to achieve their goals efficiently.</p>
+                <p class="card-caption">Last updated: December 2024</p>
+            </div>
+        </section>
+
+        <section class="implementation-guide">
+            <h2 class="section-title">Implementation Guide</h2>
+            <div class="guide-grid">
+                <div class="guide-item">
+                    <h3 class="guide-title">CSS Variables</h3>
+                    <p class="guide-text">Use CSS custom properties for consistent typography across your application.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="guide-title">Responsive Design</h3>
+                    <p class="guide-text">Typography scales appropriately on mobile devices for optimal readability.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="guide-title">Accessibility</h3>
+                    <p class="guide-text">Color contrast ratios meet WCAG guidelines for inclusive design.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

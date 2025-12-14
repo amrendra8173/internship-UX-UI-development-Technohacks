@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App Wireframe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        
+        .phone {
+            width: 375px;
+            height: 667px;
+            background: white;
+            border: 2px solid #333;
+            border-radius: 20px;
+            margin: 0 auto 30px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .screen {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            height: 60px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+        
+        .footer {
+            height: 60px;
+            border-top: 1px solid #ddd;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        
+        .box {
+            border: 1px solid #999;
+            background: #f9f9f9;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        
+        .button {
+            border: 2px solid #333;
+            padding: 12px 24px;
+            text-align: center;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+        
+        .input {
+            border: 1px solid #999;
+            padding: 12px;
+            margin: 10px 0;
+            width: 100%;
+        }
+        
+        .nav-item {
+            width: 50px;
+            height: 40px;
+            border: 1px solid #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+        
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            height: 80px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .grid-item {
+            border: 1px solid #999;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        h2 {
+            text-align: center;
+            margin: 20px 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h2>Login Screen</h2>
+    <div class="phone">
+        <div class="screen">
+            <div class="header">
+                <div class="box" style="width: 30px; height: 20px;"></div>
+                <div class="subtitle">Login</div>
+                <div class="box" style="width: 30px; height: 20px;"></div>
+            </div>
+            <div class="content">
+                <div class="title">Welcome Back</div>
+                <div class="subtitle">Sign in to continue</div>
+                <input class="input" placeholder="Email">
+                <input class="input" placeholder="Password">
+                <div class="button">LOGIN</div>
+                <div class="button" style="border-style: dashed;">Sign Up</div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Home Screen</h2>
+    <div class="phone">
+        <div class="screen">
+            <div class="header">
+                <div class="box" style="width: 30px; height: 20px;"></div>
+                <div class="subtitle">Home</div>
+                <div class="box" style="width: 30px; height: 20px;"></div>
+            </div>
+            <div class="content">
+                <div class="title">Dashboard</div>
+                <div class="card">Feature Card 1</div>
+                <div class="card">Feature Card 2</div>
+                <div class="card">Feature Card 3</div>
+                <div class="grid">
+                    <div class="grid-item">Item 1</div>
+                    <div class="grid-item">Item 2</div>
+                    <div class="grid-item">Item 3</div>
+                    <div class="grid-item">Item 4</div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="nav-item">Home</div>
+                <div class="nav-item">Search</div>
+                <div class="nav-item">Profile</div>
+                <div class="nav-item">Menu</div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Profile Screen</h2>
+    <div class="phone">
+        <div class="screen">
+            <div class="header">
+                <div class="box" style="width: 30px; height: 20px;">←</div>
+                <div class="subtitle">Profile</div>
+                <div class="box" style="width: 30px; height: 20px;">⋯</div>
+            </div>
+            <div class="content">
+                <div class="box" style="width: 80px; height: 80px; margin: 20px auto; border-radius: 50%;">Avatar</div>
+                <div class="title" style="text-align: center;">User Name</div>
+                <div class="subtitle" style="text-align: center;">user@email.com</div>
+                <div class="card">Account Settings</div>
+                <div class="card">Notifications</div>
+                <div class="card">Privacy</div>
+                <div class="card">Help & Support</div>
+                <div class="button" style="border-color: red; color: red;">Logout</div>
+            </div>
+            <div class="footer">
+                <div class="nav-item">Home</div>
+                <div class="nav-item">Search</div>
+                <div class="nav-item" style="background: #eee;">Profile</div>
+                <div class="nav-item">Menu</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

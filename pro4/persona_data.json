@@ -1,0 +1,139 @@
+{
+  "personas": [
+    {
+      "id": "sarah",
+      "name": "Sarah Chen",
+      "tagline": "The Busy Professional",
+      "age": 28,
+      "occupation": "Marketing Manager",
+      "location": "Urban area",
+      "income": "$65,000/year",
+      "techSavviness": "High",
+      "accentColor": "#6F42C1",
+      "goals": [
+        "Maintain fitness despite busy schedule",
+        "Track workouts during lunch breaks",
+        "Monitor progress without complex setup",
+        "Stay motivated with quick wins"
+      ],
+      "challenges": [
+        "Limited time for lengthy sessions",
+        "Inconsistent schedule",
+        "Needs simple, fast tracking",
+        "Often forgets to log activities"
+      ],
+      "motivations": [
+        "Career advancement requires energy",
+        "Professional confidence",
+        "Values efficiency",
+        "Time-saving solutions"
+      ],
+      "usagePatterns": [
+        "Quick 5-10 minute sessions",
+        "Prefers automated tracking",
+        "Uses during commute/breaks",
+        "Needs offline functionality"
+      ]
+    },
+    {
+      "id": "mike",
+      "name": "Mike Rodriguez",
+      "tagline": "The Fitness Enthusiast",
+      "age": 35,
+      "occupation": "Personal Trainer",
+      "location": "Suburban area",
+      "income": "$45,000/year",
+      "techSavviness": "Medium-High",
+      "accentColor": "#20C997",
+      "goals": [
+        "Track detailed workout metrics",
+        "Monitor client progress",
+        "Share achievements with community",
+        "Optimize training routines"
+      ],
+      "challenges": [
+        "Needs comprehensive data analysis",
+        "Track multiple clients",
+        "Requires detailed exercise library",
+        "Professional-grade features needed"
+      ],
+      "motivations": [
+        "Passionate about fitness",
+        "Help others achieve goals",
+        "Values detailed analytics",
+        "Enjoys community engagement"
+      ],
+      "usagePatterns": [
+        "Daily usage, multiple sessions",
+        "Detailed logging and analysis",
+        "Social sharing features",
+        "Professional tools integration"
+      ]
+    },
+    {
+      "id": "emma",
+      "name": "Emma Thompson",
+      "tagline": "The Health-Conscious Beginner",
+      "age": 42,
+      "occupation": "Teacher",
+      "location": "Small town",
+      "income": "$48,000/year",
+      "techSavviness": "Medium",
+      "accentColor": "#E83E8C",
+      "goals": [
+        "Start sustainable fitness routine",
+        "Learn proper exercise techniques",
+        "Track basic health metrics",
+        "Build healthy habits gradually"
+      ],
+      "challenges": [
+        "Intimidated by complex apps",
+        "Needs guidance and education",
+        "Limited fitness knowledge",
+        "Prefers simple interface"
+      ],
+      "motivations": [
+        "Doctor recommended activity",
+        "Set good example for students",
+        "Improved energy and health",
+        "Supportive environment"
+      ],
+      "usagePatterns": [
+        "Gradual adoption, learning-focused",
+        "Prefers guided workouts",
+        "Needs educational content",
+        "Values encouragement"
+      ]
+    }
+  ],
+  "designSystem": {
+    "colors": {
+      "primary": "#007BFF",
+      "success": "#28A745",
+      "warning": "#FD7E14",
+      "danger": "#DC3545",
+      "darkGray": "#343A40",
+      "mediumGray": "#6C757D",
+      "lightGray": "#F8F9FA",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "fontFamily": "Inter",
+      "sizes": {
+        "h1": "32px",
+        "h2": "24px",
+        "h3": "20px",
+        "body": "16px",
+        "small": "14px",
+        "caption": "12px"
+      }
+    },
+    "spacing": {
+      "xs": "8px",
+      "sm": "16px",
+      "md": "24px",
+      "lg": "32px",
+      "xl": "48px"
+    }
+  }
+}
